@@ -13,6 +13,7 @@ import os
 # The popup itself: 166 characters, inside the 199-character gate.
 # Honesty first (nothing you'll notice), then the worst possible moment
 # (mid-deck, 40 tabs, unsaved sentence), then the fake choice as buttons.
+# Revised after local test: kept the buttons, they sell the popup format.
 LINE = "Restart required: this update changes nothing you'll notice, but it insists on happening now — mid-deck, 40 tabs open, sentence unsaved. [Restart] [Snooze and suffer]"
 
 assert 1 <= len(LINE) <= 199, len(LINE)
